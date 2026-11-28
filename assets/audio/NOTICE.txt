@@ -1,0 +1,17 @@
+Speech denoising model: bd.rnnn (beguiling-drafter), by Gregor Richards,
+converted for FFmpeg arnndn by Paul B Mahol / richardpl.
+
+Source: https://github.com/richardpl/arnndn-models
+Revision: 0fda24c46d78f0207d820bb970fbe85c1971b39c
+File: bd.rnnn
+SHA-256: ae3f7411e1e6a884f839a4a145c394408398f09854dbc1216ee02faafc98a17b
+
+Model provenance: https://github.com/GregorR/rnnoise-models
+The model author states that the model data (excluding tools and README)
+is noncreative and not subject to copyright. No upstream tool code is bundled.
+The model is provided without a guarantee of speech separation or quality.
+
+Person background segmentation uses Google's bundled ML Kit native SDK through
+the google_mlkit_selfie_segmentation community Flutter plugin. Plugin licenses
+are included by Flutter's generated license registry. ML Kit SDK terms apply:
+https://developers.google.com/ml-kit/terms

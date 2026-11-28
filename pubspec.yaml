@@ -1,0 +1,40 @@
+name: trimr
+description: Modular mobile video editor scaffold.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  ffmpeg_kit_flutter_new: ^4.6.7
+  file_picker: ^13.1.0
+  flutter:
+    sdk: flutter
+  google_mlkit_selfie_segmentation: ^0.12.1
+  path_provider: ^2.1.6
+  record: ^7.1.2
+  video_player: ^2.14.1
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+flutter:
+  default-flavor: production
+  uses-material-design: true
+  assets:
+    - assets/audio/bd.rnnn
+    - assets/audio/NOTICE.txt
+    - assets/branding/logo.png
+    - assets/gl_transitions/LICENSE
+    - assets/gl_transitions/NOTICE.txt
+    - assets/gl_transitions/provenance.json
+  shaders:
+    - assets/gl_transitions/crosswarp.frag
+    - assets/gl_transitions/Dreamy.frag
+    - assets/gl_transitions/Swirl.frag
+    - assets/gl_transitions/GlitchMemories.frag
+    - assets/gl_transitions/directionalwipe.frag
+    - assets/gl_transitions/circleopen.frag
+    - assets/gl_transitions/windowslice.frag
+    - assets/gl_transitions/pixelize.frag

@@ -1,0 +1,45 @@
+GL Transitions — pinned revision e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448
+https://github.com/gl-transitions/gl-transitions
+
+MIT-licensed sources adapted for Flutter; upstream parameter defaults are fixed.
+
+crosswarp
+// Author: Eke Péter <peterekepeter@gmail.com>
+// License: MIT
+https://raw.githubusercontent.com/gl-transitions/gl-transitions/e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448/transitions/crosswarp.glsl
+
+Dreamy
+// Author: mikolalysenko
+// License: MIT
+https://raw.githubusercontent.com/gl-transitions/gl-transitions/e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448/transitions/Dreamy.glsl
+
+Swirl
+// License: MIT
+// Author: Sergey Kosarevsky
+https://raw.githubusercontent.com/gl-transitions/gl-transitions/e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448/transitions/Swirl.glsl
+
+GlitchMemories
+// Author: Gunnar Roth
+// License: MIT
+https://raw.githubusercontent.com/gl-transitions/gl-transitions/e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448/transitions/GlitchMemories.glsl
+
+directionalwipe
+// Author: gre
+// License: MIT
+https://raw.githubusercontent.com/gl-transitions/gl-transitions/e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448/transitions/directionalwipe.glsl
+
+circleopen
+// Author: gre
+// License: MIT
+https://raw.githubusercontent.com/gl-transitions/gl-transitions/e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448/transitions/circleopen.glsl
+
+windowslice
+// Author: gre
+// License: MIT
+https://raw.githubusercontent.com/gl-transitions/gl-transitions/e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448/transitions/windowslice.glsl
+
+pixelize
+// Author: gre
+// License: MIT
+https://raw.githubusercontent.com/gl-transitions/gl-transitions/e1e4bde9b4dad3cb7bdd7ed28e4b97f469d90448/transitions/pixelize.glsl
+

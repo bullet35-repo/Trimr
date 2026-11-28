@@ -1,0 +1,9 @@
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+*.iml
+.idea/
+.env
+.env.local
+*.env.local
+/rea-project/
